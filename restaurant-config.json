@@ -1,0 +1,130 @@
+{
+  "__meta": {
+    "template": "klinks-restaurant-biolink",
+    "version": 2,
+    "exportedAt": "2026-05-24T00:00:00.000Z",
+    "brandName": "Pinerolo Pizzaria",
+    "_note": "Snapshot de referência. Use Tweaks → Import Config para carregar este arquivo em um projeto duplicado."
+  },
+  "config": {
+    "brandName": "Pinerolo Pizzaria",
+    "brandNameAccent": "Pizzaria",
+    "brandTagline": "Massa de Longa Fermentação, Delivery e Experiência italiana em Penha.",
+    "brandLogoLetter": "P",
+    "brandLogoImage": "",
+    "brandVerifiedLabel": "Página oficial",
+    "brandLocation": "Penha · SC",
+
+    "statusIsOpen": true,
+    "statusOpenLabel": "Aberto agora",
+    "statusClosedLabel": "Fechado",
+    "statusClosesAt": "Hoje · até 23h00",
+
+    "themePrimaryHue": 0,
+    "themeAccentHue": 44,
+    "themeBgStyle": "espresso",
+    "themeCornerStyle": "sharp",
+
+    "primaryCtaLabel": "Pedir pelo Delivery",
+    "primaryCtaSublabel": "Entrega em ~35 min · Pague no app",
+    "primaryCtaUrl": "https://app.cardapioweb.com/pinerolopizzaria",
+    "primaryCtaIcon": "delivery",
+
+    "btn1Enabled": true,
+    "btn1Label": "Chamar no WhatsApp",
+    "btn1Sublabel": "Atendimento rápido — 18:30h às 23h",
+    "btn1Url": "https://api.whatsapp.com/send?phone=5547992000820&text=Boa%20noite%2C%20Tudo%20bem%3F%20Gostaria%20de%20pedir%20uma%20pizza",
+    "btn1Icon": "whatsapp",
+    "btn1Variant": "whatsapp",
+
+    "btn2Enabled": false,
+    "btn2Label": "Ver Cardápio Digital",
+    "btn2Sublabel": "28 sabores · massa de fermentação natural",
+    "btn2Url": "https://pinerolo.example.com/cardapio",
+    "btn2Icon": "menu",
+    "btn2Variant": "default",
+
+    "btn3Enabled": false,
+    "btn3Label": "",
+    "btn3Sublabel": "",
+    "btn3Url": "#",
+    "btn3Icon": "link",
+    "btn3Variant": "default",
+
+    "promoEnabled": true,
+    "promoEyebrow": "PROMOÇÃO DO MÊS",
+    "promoTitle": "Cheese Potato",
+    "promoTitleAccent": "Margherita",
+    "promoDescription": "Duranto todo o Mês de Junho, Um preço exclusivo na nossa pizza do Mês. Massa de longa fermentação. Pizza Grande 12 Fatias 35cm.",
+    "promoImage": "",
+    "promoImageX": 50,
+    "promoImageY": 50,
+    "promoImageZoom": 100,
+    "promoCtaLabel": "Aproveitar agora",
+    "promoCtaUrl": "#promo",
+    "promoWhen": "Disponível de 01/06 a 31/06",
+
+    "tourEnabled": true,
+    "tourLabel": "Tour 360°",
+    "tourCaption": "",
+    "tourImage": "",
+    "tourImageX": 50,
+    "tourImageY": 50,
+    "tourImageZoom": 100,
+    "tourEmbedUrl": "",
+    "tourCtaLabel": "Ver em tela cheia",
+    "tourCtaUrl": "#tour",
+
+    "shortcut1Enabled": true,
+    "shortcut1Label": "Como chegar-",
+    "shortcut1Icon": "pin",
+    "shortcut1Url": "https://maps.app.goo.gl/amJ9vn2rkp4FVcD98",
+
+    "shortcut2Enabled": true,
+    "shortcut2Label": "Avaliar no Google",
+    "shortcut2Icon": "star",
+    "shortcut2Url": "https://www.google.com/maps/place//data=!4m3!3m2!1s0x94d8d1003a81d4c3:0x4b587135efaa714d!12e1?source=g.page.m._&laa=merchant-review-solicitation",
+
+    "shortcut3Enabled": false,
+    "shortcut3Label": "Instagram",
+    "shortcut3Icon": "instagram",
+    "shortcut3Url": "https://instagram.com/pinerolo",
+
+    "shortcut4Enabled": false,
+    "shortcut4Label": "Reservar mesa",
+    "shortcut4Icon": "calendar",
+    "shortcut4Url": "#reserva",
+
+    "shortcut5Enabled": false,
+    "shortcut5Label": "",
+    "shortcut5Icon": "link",
+    "shortcut5Url": "#",
+
+    "shortcut6Enabled": false,
+    "shortcut6Label": "",
+    "shortcut6Icon": "link",
+    "shortcut6Url": "#",
+
+    "infoAddress": "R. Timóteo Perfeito Flores, 3482",
+    "infoCity": "Gravatá - Penha",
+    "infoDistance": "2,1 KM",
+    "infoHours": "Seg a Seg · 18:30h–23:10h",
+    "infoDeliveryTime": "35 MIN",
+
+    "footerSignature": "Criado por",
+    "footerCompany": "Assessoria Kurtz",
+    "footerBadgeLetter": "k",
+
+    "showWhatsApp": true,
+    "showInstagram": true,
+    "showGoogle": true,
+    "showAddress": true,
+    "showHours": true,
+
+    "themePreset": "custom",
+
+    "seoTitle": "",
+    "seoDescription": "",
+    "seoOgImage": ""
+  }
+}
